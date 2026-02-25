@@ -1,6 +1,6 @@
 # Assignment 2: Document Similarity using MapReduce
 
-Name: Vamsi Aakashb Samudrala 
+Name: Vamsi Aakash Samudrala 
 
 Student ID: 801425922
 
