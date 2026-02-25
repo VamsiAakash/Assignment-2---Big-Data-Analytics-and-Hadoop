@@ -174,7 +174,7 @@ Challenge 5 — Union calculation:** Cannot compute the union inside `reduce()` 
 
 ## Sample Input
 
-**Input from `input.txt`
+##Input from `input.txt`
 ```
 Document1 This is a sample document containing words
 Document2 Another document that also has words
@@ -183,7 +183,7 @@ Document3 Sample text with different words
 
 ## Sample Output
 
-**Output from `input.txt`
+##Output from `input.txt`
 ```
 Document1, Document2    Similarity: 0.56
 Document1, Document3    Similarity: 0.42
@@ -192,7 +192,7 @@ Document2, Document3    Similarity: 0.50
 
 ## Obtained Output
 
-**Actual output from `part-r-00000`
+##Actual output from `part-r-00000`
 ```
 Document2, Document3	Similarity: 0.10
 Document1, Document3	Similarity: 0.20
